@@ -1,0 +1,171 @@
+body{
+    background-color: black;
+}
+.pic{
+    width: 500px;
+    transition: all 1s
+}
+.name{
+    font-size: 25px;
+    font-weight: bold;
+    color: #d29d2b;
+     
+}
+.pic:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+ 
+}
+nav a:hover{
+    color: #d29d2b;
+}
+
+.rate{
+    position: relative;
+    top: -210px;
+}
+.btn{
+    position: relative;
+    top: 35px;
+}
+.start{
+   background-color: #d29a21;
+   font-weight: bold;
+   padding: 11px 28px;
+   border-radius: 30px;
+   box-shadow: 0 3px 40px #555453;
+}
+.explore{
+    background-color: rgb(1, 1, 44);
+    border: 1px solid rgb(70, 66, 66);
+    border-radius: 30px;
+    padding: 8px 28px;
+    font-size: 18px;
+   font-weight:bold;
+   
+}
+.start:hover{
+    background-color: black;
+    color:#d29d2b;
+    border: 1px solid #d29d2b;
+    font-weight: 700;
+}
+.explore:hover{
+    background-color: white;
+    color: black;
+}
+
+.e-commerce{
+    position: relative;
+   top: -190px;
+   
+}
+
+.car{
+    border: 1px solid rgb(48, 47, 47);
+    border-radius: 20px;
+}
+.buy{
+    border-radius: 25px;
+    text-align: center;
+    font-size: 14px;
+   
+}
+.cards{
+    position: relative;
+    top: -200px;
+}
+.popular{
+    background-color: rgb(2, 1, 20);
+    transition: all 1s;
+}
+
+.popular:hover{
+   transform: scale(1.1);
+   cursor: pointer;
+}
+
+.image1{
+    width: 630px;
+    transition: all 1s;
+}
+
+.feature{
+    position: relative;
+    top: -290px;
+}
+
+.email{
+    border-radius: 8px;
+    background-color: rgb(2, 1, 20);
+}
+
+.full{
+     border-radius: 8px;
+     background-color: rgb(2, 1, 20);
+  
+}
+
+.send{
+    background-color: #d29d2b;
+    font-weight: bold;
+    border-radius: 30px;
+    box-shadow: 5px 15px 40px rgb(90, 87, 87);
+}
+.send:hover{
+    background-color: #bb8511;
+    cursor: pointer;
+   
+}
+
+.contact-1{
+position: relative;
+top: -530px;
+}
+
+
+
+.foot{
+    position: relative;
+    top: -600px;
+}
+
+.content{
+    border-bottom: 1px rgb(44, 43, 43) solid;
+}
+
+.last{
+    background-color: rgb(24, 23, 23);
+}
+.about{
+    transition: all 1s;
+}
+.about:hover{
+    border: 1px solid #d29d2b;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.care{
+    transition: all 1s;
+}
+.care:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.cart{
+    transition: all 1s;
+}
+
+
+.cart:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.image1:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
